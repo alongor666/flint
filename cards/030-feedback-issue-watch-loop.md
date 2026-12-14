@@ -1,6 +1,6 @@
 # 030 · 优化需求 issue 定时轮询 → 按工作流建卡
 
-- 状态: discussed（2026-12-14 20:21 owner 确认落地：先建 030 卡，再排定时任务）
+- 状态: shipped（2026-12-14 落地：协议④ + Cola 定时任务已排）
 - 目标仓: flint（本仓协议 + 本机定时任务；不改 chexian-api）
 - 类型: 流程/协议
 - 录入: 2026-12-13
@@ -33,3 +33,10 @@
 根本目的是让每条优化需求在写第一行代码之前，先有一份可审计的讨论与预探索记录——避免拿到一句话就直接动手，也避免同一诉求被重复录入。定时任务只负责把新 issue 接住并推到「该 owner 拍板」的位置，不代替拍板。
 
 落地形态：本仓新增 `docs/watch.md`（协议④）+ AGENTS.md 路由表一行；Cola 本机 cron 每天 8/10/12/14/16/18/20 点跑，state 文件 `~/.cache/flint-watch/state.json`。
+
+## 落地记录（2026-12-14）
+
+- 本仓：`docs/watch.md`（协议④ 定时轮询）+ `AGENTS.md` 路由表「轮询」一行 + 本卡，commit `579b83a`
+- Cola 定时任务「优化需求 issue 轮询（建 flint 卡）」：`0 8,10,12,14,16,18,20 * * *`（本机时区），catch-up skip，id `2573ff6f-9eee-49e6-a5a5-9d9b0848ab56`；gate 脚本 `~/.cache/flint-watch/gate.py`（无新 issue 输出 `{"wake": false}` 保持静默）
+- 状态文件 `~/.cache/flint-watch/state.json` 已初始化
+- 首次运行预期接住 #3063（2026-12-14 15:18 owner 页面上提的「建立降责减损后预期赔付率分析，联动观赔工作台」）

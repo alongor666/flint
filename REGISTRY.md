@@ -32,4 +32,4 @@
 | [028](cards/028-home-loop-taskflow-pill.md) | building（一期 PR #2731 已合并上线；二期 [#2792](https://github.com/alongor666/chexian-api/issues/2792) → [PR #2796](https://github.com/alongor666/chexian-api/pull/2796) 九项 CI 全绿可合并就绪待 owner；纯态口径默认假设待走查） | chexian-api | 全站常驻胶囊＋两级展开（指标列表→单指标八步）；派工归 029 | 2026-10-28 |
 
 | [029](cards/029-taskflow-dispatch-feishu-group.md) | shipped | chexian-api | owner授权合并 [PR #2732](https://github.com/alongor666/chexian-api/pull/2732) 至82de11a7f，#2725关闭；独评与9项CI通过，网页派工入口保留；生产配置/补列/真实群验收另核 | 2026-10-29 |
-| [030](cards/030-feedback-issue-watch-loop.md) | discussed | flint | 优化需求 issue 定时轮询（8–20 每 2h）→ 按工作流建卡，三停点待批 | 2026-12-13 |
+| [030](cards/030-feedback-issue-watch-loop.md) | shipped | flint | 协议④ 落地 + Cola 定时任务（8–20 每 2h）：优化需求 issue 轮询 → 建卡，三停点等 owner | 2026-12-13 |
