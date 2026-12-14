@@ -13,6 +13,7 @@
 | 录入 | owner 丢入想法/灵感（任何形式） | [`docs/intake.md`](docs/intake.md) —— AUQ 四步 + 防重三律 + 卡生命周期 + 公开仓红线 + 卡模板 |
 | 探索 | owner 确认某 `discussed` 卡 | [`docs/scout.md`](docs/scout.md) —— PR 实施方案深度 + 证据纪律三则 + 粒度映射 |
 | 开工 | owner 说「开工 NNN」 | [`docs/build.md`](docs/build.md) —— 标准流程 9 步双闸（DSH·GLM5.3 规划评审 + 主会话修复复评） |
+| 轮询 | 定时任务（每日 8–20 每 2 小时） | [`docs/watch.md`](docs/watch.md) —— 优化需求 issue 队列筛新 + 三停点 + 防重 + 空轮静默 |
 
 🔴 未读对应分支协议不得执行该事件。
 
