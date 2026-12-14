@@ -33,3 +33,4 @@
 
 | [029](cards/029-taskflow-dispatch-feishu-group.md) | shipped | chexian-api | owner授权合并 [PR #2732](https://github.com/alongor666/chexian-api/pull/2732) 至82de11a7f，#2725关闭；独评与9项CI通过，网页派工入口保留；生产配置/补列/真实群验收另核 | 2026-10-29 |
 | [030](cards/030-feedback-issue-watch-loop.md) | shipped | flint | 协议④ 落地 + Cola 定时任务（8–20 每 2h）：优化需求 issue 轮询 → 建卡，三停点等 owner | 2026-12-13 |
+| [031](cards/031-hunch-loss-reduction-expected-loss-ratio.md) | clarifying | chexian-api | #3063 观赔工作台录减损金额 → 降责减损后预期赔付率（录入点/公式/呈现/清零四问待答） | 2026-12-14 |
